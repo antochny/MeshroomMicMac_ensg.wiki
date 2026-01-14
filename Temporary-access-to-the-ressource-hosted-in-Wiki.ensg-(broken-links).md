@@ -10,6 +10,8 @@ Tutorials from ENSG Wiki :
 
 [5_GrandLeez.docx](https://github.com/user-attachments/files/24564435/5_GrandLeez.docx)
 
+The data sets for the ENSG tutorials can be found here : https://micmac.ensg.eu/index.php/Datasets
+
 New tutorial from MAP-CNRS :
 
 [05_StSernin_ABCFacile.odt](https://github.com/user-attachments/files/24564532/05_StSernin_ABCFacile.odt)
